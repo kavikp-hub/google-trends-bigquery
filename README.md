@@ -1,19 +1,19 @@
 Google Trends Analytics with BigQuery
-📌 Project Overview
 
-This project explores Google Search Trends using the Google Cloud Public Dataset bigquery-public-data.google_trends.top_terms.
-I used SQL queries in BigQuery to analyze search interest in "Artificial Intelligence" and other trending terms over time.
+This project explores Google Search Trends using the Google Cloud Public Dataset:
+bigquery-public-data.google_trends.top_terms.
 
-🛠️ Tech Stack
+I used SQL queries in BigQuery to analyze search interest in Artificial Intelligence and other trending terms over time.
 
-Google BigQuery (public datasets)
+🚀 Tech Stack
+
+Google BigQuery (Public Datasets)
 
 SQL
 
 GitHub (for project documentation & showcase)
 
-📊 Queries & Insights
-1️⃣ AI Trends Over Time
+📊 Query 1: AI Trends Over Time
 SELECT
   refresh_date AS date,
   SUM(score) AS trend_score
@@ -26,11 +26,7 @@ GROUP BY
 ORDER BY
   date ASC;
 
-
-📈 Insight:
-This query shows how global interest in Artificial Intelligence has grown steadily over the last decade, reflecting its rise in technology and media.
-
-2️⃣ Top 10 Trending Terms on a Specific Date
+📈 Query 2: Top 10 Trending Terms on a Specific Date
 SELECT
   refresh_date,
   term,
@@ -43,22 +39,10 @@ ORDER BY
   score DESC
 LIMIT 10;
 
+💡 Learnings
 
-📈 Insight:
-This query returns the Top 10 trending terms on 1st August 2024. It highlights what people were searching for the most on that day.
+Using public datasets in BigQuery
 
-🚀 How to Use
+Writing SQL queries for trend analysis
 
-Open Google BigQuery in Google Cloud Console.
-
-Copy and run the SQL queries above.
-
-Modify the term or refresh_date to explore different topics.
-
-📝 Project Learnings
-
-Learned how to use public datasets in BigQuery.
-
-Practiced writing SQL queries for trend analysis.
-
-Discovered how to extract meaningful insights from search data.
+Extracting meaningful insights from search data
